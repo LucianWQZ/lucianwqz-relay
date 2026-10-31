@@ -1,0 +1,357 @@
+{
+  "schema": "R9_GRAPH_SCOPED_BASE_FINAL_HANDOFF_V1",
+  "updated_at_utc": "2026-10-31T15:07:35.514893+00:00",
+  "task": "adapt / MRV2 Draft Sliding Window Draft Graph",
+  "session_id": "20261031T040443Z_R9_node140_f25dce7e",
+  "actual_last_host": "node-25-139",
+  "status": "SCOPED_BASE_DELIVERED_WAIT_USER_FINAL_PR",
+  "scope_readiness": "READY_FOR_BOUNDED_EXPERIMENTAL_USE_AND_REVIEW",
+  "full_original_scope": "NOT_READY_REMAINING_LIMITS_RETAINED",
+  "release_approved": false,
+  "public_graph_gate": "FROZEN",
+  "automatic_resume": false,
+  "device_dispatch_enabled": false,
+  "public_code": {
+    "sha": "f91e41be39128621188b77e678c0f6ed8b006aa9",
+    "tree": "21cd0bff8155a60412f3ab67cb6603ccc1203bf3",
+    "production_tree": "73e1efe35189967d284592eca31361b2b6a4b3e9",
+    "branch": "dev/mrv2-graph-pr017-dflash2-r9-20261031",
+    "source": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/work/node140/integration_PR017_Graph_R9/vllm-ascend",
+    "base_PR": "017cfca1c74c2e0b9984876bd4250593ed681908",
+    "paired_vllm": "544f182d9f0c9bfe8bd7645525951d5e3692a542",
+    "paired_source": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/work/node140/integration_PR017_GraphC294/vllm",
+    "relative_commits_with_author_matching_DCO": 17,
+    "changed_paths": 54,
+    "contains_private_tools_logs_models_environment_binary": false,
+    "review_branch": "review/mrv2-draft-window-graph-dflash2-20261031",
+    "review_URL": "https://github.com/LucianWQZ/vllm-ascend/tree/review/mrv2-draft-window-graph-dflash2-20261031",
+    "normal_FF_push_verified": true,
+    "nonGraph_delivery_still": "017cfca1c74c2e0b9984876bd4250593ed681908",
+    "PR20288_modified": false,
+    "upstream_merge": false
+  },
+  "last_device": {
+    "candidate": "C322",
+    "sha": "75c21db2b6801e9edfed22ff34cd7d3d8656abf9",
+    "tree": "bd3246e35b6d386eda6081f21f0e1f17a264180a",
+    "production_tree": "73e1efe35189967d284592eca31361b2b6a4b3e9",
+    "source": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/candidates/node139/C322_PR017_Graph_private_tools/vllm-ascend",
+    "runtime_manifest": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runtime/node139/C322_PR017_Graph_private_tools/runtime_manifest.json",
+      "bytes": 1353680,
+      "sha256": "3158b2db48326be56614141a397934b987bbd4d9eb1846086ab8f910890f7c57"
+    },
+    "actual_import": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/orchestration/node139_C318_resume/runtime_prepare/C322_actual_Graph_import01.json",
+      "bytes": 10359,
+      "sha256": "ebeaf3fc2f41129d169241771c1f9193a5a569295380a8d0bc63f45c373c2a6b"
+    },
+    "native_sha256": "ef173159087e6af357f5559ffceb8decf9dd5757e5f7f44fcb35a265ff426f3d",
+    "csrc_tree": "19b96b8af59b825cf74b9ad7010be76dc30a3a5b",
+    "environment": "IndependentCP3123.12.15; torch2.10.0+cpu/PTA2.10.0.post4/Triton3.6/Transformers5.19; same own native/CANN9.1 installation. Generic approved dependency files are readonly shared; exact hashes/provenance in manifest/import. No global upgrade.",
+    "pending_uncommitted_changes": "NONE in public tree/fixed device Source; private readonly control corrections live outside production and retain original execution snapshots"
+  },
+  "clock": {
+    "original_auth": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/state/R9_NODE140_GRAPH_DFLASH2_AUTH_20H.json",
+      "bytes": 968,
+      "sha256": "efdc6b09019e4e0884b1e4d47264ef7ba407693c29534487afb1f2d9a01944cb"
+    },
+    "t0_utc": "2026-10-31T04:04:43.176029Z",
+    "t0_asia_shanghai": "2026-10-31T12:04:43.176029+08:00",
+    "cleanup_start_utc": "2026-10-31T22:34:43.176029Z",
+    "hard_deadline_utc": "2026-11-01T00:04:43.176029Z",
+    "hard_deadline_asia_shanghai": "2026-11-01T08:04:43.176029+08:00",
+    "early_device_work_finished": true,
+    "not_new_window": true
+  },
+  "management": {
+    "estimate_overall_percent": 96,
+    "weights": {
+      "common": [
+        10,
+        10
+      ],
+      "DSpark": [
+        65,
+        65
+      ],
+      "DFlash": [
+        11,
+        12
+      ],
+      "Eagle": [
+        6,
+        8
+      ],
+      "final_delivery": [
+        4,
+        5
+      ]
+    },
+    "change": "Only final integrated necessary qualification/real guard subitem +1 (3->4); no scores for commits/tools/approval replies or repeated requalification."
+  },
+  "evidence": {
+    "public_source": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/orchestration/node139_C318_resume/C321_final_Source_identity01.json",
+      "bytes": 4804,
+      "sha256": "f12e61ba08c663f85d9fb8406126503c6546f759e684a1104b26966f18a70251"
+    },
+    "impact_reuse": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/orchestration/node139_C318_resume/C321_production_impact_reuse01.json",
+      "bytes": 35413,
+      "sha256": "41436525fd08abd5d7c3d94d0ccfe363e5f50552c911583a4158b9c7d9cde2f9"
+    },
+    "plain_commands": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/orchestration/node139_C318_resume/C322_service_entry_scope.json",
+      "bytes": 68196,
+      "sha256": "1546b8f7550abe88235fb27adf2215e27a0df801339c3fc05121633c4947a729"
+    },
+    "GLM_DFlash_Target48": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/orchestration/node139_C318_resume/GLM_DFlash_numeric_subsetC319_prepare/OFF-ON-Target48-joint.json",
+      "bytes": 359114,
+      "sha256": "0754b5e02491850e2cb2feeafa360f9d0e95033e632aa2ebcde1315da3964779"
+    },
+    "GLM_DFlash_Target48_execution": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/orchestration/node139_C318_resume/GLM_DFlash_numeric_subsetC319_prepare/Target48-join-execution.json",
+      "bytes": 4583,
+      "sha256": "0195420de77bf360de57d19bf77de8376c30d2190486afbe1efe5b18f3adbf8c"
+    },
+    "GLM_DFlash_normal_reader": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/orchestration/node139_C318_resume/C319_GLM_DFlash_normal_reader_closed_scope01.json",
+      "bytes": 14139,
+      "sha256": "8bdcc45561b895a7dfd12280facbd6fb9ff33114171464219503be728f231961"
+    },
+    "Full8_normal": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/raw/C322_R9_Qwen36_Full8_TP4_single33025_out64_HTTP_G_ON_02_node139/derived-qualification-readonly.json",
+      "bytes": 11236,
+      "sha256": "5eb98e660f426fb6bdd8d8262c52d4f88e111453147f7af1d89ec1778749e162"
+    },
+    "Full8_normal_reader": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/orchestration/node139_C318_resume/Full8_C322_single_guard_prepared/C322_normal_reader_source_api_scope01.json",
+      "bytes": 57481,
+      "sha256": "50da224a385fa2ef3c17488acce1ca6946c2b5a8db7b996ac45602c944977144"
+    },
+    "DSpark12": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/reanalysis/DSpark_node139_C319_initial12/summary.json",
+      "bytes": 24167,
+      "sha256": "55a09f5d57b3b92f08820b34281ce8fd8c16586d4e1fb2e4811363ab765ce00e"
+    },
+    "DSpark_metrics": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/reanalysis/DSpark_node139_C319_initial12/metrics.csv",
+      "bytes": 2006,
+      "sha256": "a965464a8e4a8d87ef0787e9dde249ca5baaad9704a5742ec7f7cbf09d079138"
+    },
+    "DSpark_comparisons": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/reanalysis/DSpark_node139_C319_initial12/comparisons.csv",
+      "bytes": 2397,
+      "sha256": "1e10a5db9230ba1d368c836ac3e833383adc8e2559b8f0b95fc8f052637e1dd6"
+    },
+    "DFlash2_six": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/reanalysis/DFlash2_sixcell_performance/summary.json",
+      "bytes": 9557,
+      "sha256": "10e887f0afbf404d28ce3802af2206b8f0bfc64e38a782949af6a3ab5046f28d"
+    },
+    "DFlash2_metrics": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/reanalysis/DFlash2_sixcell_performance/metrics.csv",
+      "bytes": 1398,
+      "sha256": "4d677cb01fb198a19ab75b9a7d79fb2df60957e32ed9f629ddefba96b4559a47"
+    },
+    "DFlash2_comparisons": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/reanalysis/DFlash2_sixcell_performance/comparisons.csv",
+      "bytes": 749,
+      "sha256": "4d9b1a58714909254f90d2c3673e6265f8944f49afdcb43d0d660219c3b65b54"
+    },
+    "final_release": {
+      "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/runs/20261031T040443Z_R9_node140_f25dce7e/orchestration/node139_C318_resume/R9_final_release01.json",
+      "bytes": 9330,
+      "sha256": "29e82b5886594a05164350f2f7a0dab3bdc3ca30bd44587a09f5179a1966f758"
+    }
+  },
+  "source_restore": {
+    "precondition": "Exact PR017 base Git objects are required, not an empty repository alone.",
+    "chain": "PR017 -> C320 bundle -> C321 single-commit bundle",
+    "actual_independent_bare_restore": "PASS exact complete tree/production/csrc and fsck0; no alternates",
+    "mbox": "Exported, not a separate git-am claim for these two latest bundles.",
+    "user_receiving_validation": "NOT_PERFORMED_BY_USER",
+    "files": [
+      {
+        "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/return/20261031T040443Z_R9_node140_f25dce7e/C320_PR017_source_restore01/commits-16-DCO.json",
+        "bytes": 17268,
+        "sha256": "df8e115543dc63ebce697db20b5d7dc16b8d0272fee24922a12f50d69abaf1dc"
+      },
+      {
+        "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/return/20261031T040443Z_R9_node140_f25dce7e/C320_PR017_source_restore01/graph-production-PR017-C320.bundle",
+        "bytes": 1103539,
+        "sha256": "90609b6012f49abee8940e9079fa94d54b001a37cc33d3dc0f15afe25ff5c388"
+      },
+      {
+        "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/return/20261031T040443Z_R9_node140_f25dce7e/C320_PR017_source_restore01/graph-production-PR017-C320.mbox",
+        "bytes": 1320123,
+        "sha256": "29fda40f0279f7b292307c6d510bb50b58bd5a058292aef60b0365b21e013eda"
+      },
+      {
+        "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/return/20261031T040443Z_R9_node140_f25dce7e/C320_PR017_source_restore01/restore-receipt.json",
+        "bytes": 36544,
+        "sha256": "ca10599fcfb8e6bcf00a4322f3a17fbf3dfb2ab633030cf4f7948ce1dcfb1893"
+      },
+      {
+        "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/return/20261031T040443Z_R9_node140_f25dce7e/C320_PR017_source_restore01/restored-objects-no-runtime.json",
+        "bytes": 935,
+        "sha256": "79f2f071f53a9ed987b9e7cb5e0063050ab9c704b4b4c9bd4c049cc83d17f023"
+      },
+      {
+        "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/return/20261031T040443Z_R9_node140_f25dce7e/C321_Full8_guard_increment01/commit-C321-DCO.json",
+        "bytes": 915,
+        "sha256": "c462bfe9b464236c676a93e9a99952ab61c779a48ec4f263f566d2351b7ff97f"
+      },
+      {
+        "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/return/20261031T040443Z_R9_node140_f25dce7e/C321_Full8_guard_increment01/graph-production-C320-to-C321.bundle",
+        "bytes": 73536,
+        "sha256": "e37e0d774d854e1204c1f6daacf9387c85f18a1636dd1c1489b91142aa56a342"
+      },
+      {
+        "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/return/20261031T040443Z_R9_node140_f25dce7e/C321_Full8_guard_increment01/graph-production-C320-to-C321.mbox",
+        "bytes": 23294,
+        "sha256": "4d41c75a26ae965c33044322bdc00bd13f2eee10903d5bf7dad784642e16ba31"
+      },
+      {
+        "path": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/adapt/return/20261031T040443Z_R9_node140_f25dce7e/C321_Full8_guard_increment01/restore-receipt.json",
+        "bytes": 20110,
+        "sha256": "9c54cbbe2d6010ac8c113ad66cc658e2c05bc204b0f5e35f0300ddeb83d914d5"
+      }
+    ]
+  },
+  "supported_routes": [
+    {
+      "route": "GLM5.2 DSpark",
+      "target": "/mnt/share/weights/GLM-5.2-w4a8",
+      "draft": "/mnt/share/l00887471/graph_vllm/dspark_test/sw-aspark/GLM5.2_dspark",
+      "topology": "TP16/DP1/EP",
+      "K": 8,
+      "Q": 8,
+      "W": 1024,
+      "evidence": "C302 strict three selected scenes/Target48; C318 normal actual required features and K0; C319 final12 on139. PublicC321 only Full8 guard, bounded Source reuse retains original producer.",
+      "features": "TargetFDO, DraftGraph, Async,chunked/mixed,actualprefixhit,applicableSP/legacyDSACP; FlashComm effective config/Source, independent kernel timeline not measured.",
+      "performance": "C319 same139/Phy0-15/actual16000,32000,64000,128000/n4c1/out2000/oneunit perarm/coldprefixcached0; no heavy oracle/profile. GOFF->GON TPS+28.43 to+141.52%; EON->GON TPS-9.31 to-11.08%; do not optimize toforcepositive."
+    },
+    {
+      "route": "GLM5.2 DFlash",
+      "target": "/mnt/share/weights/GLM-5.2-w4a8",
+      "draft": "/mnt/weight/GLM-5.2-FP8-DFlash",
+      "topology": "TP16/DP1/EP",
+      "K": 15,
+      "Q": 16,
+      "W": 1024,
+      "evidence": "C318/139 normalgroup0 fiveFull noncausal/K0actual/requiredfeatures; C319 sameSource OFF+ON selected7/10/11 strict numeric/Full and48Targetpairs; normal Source/API closed.",
+      "limits": "Not full14 newABA or formal GLM DFlash performance/quality."
+    },
+    {
+      "route": "Qwen3.8 DFlash2",
+      "target": "/mnt/share/weight/Qwen3.8-27B",
+      "draft": "/mnt/share/weight/Qwen3.8-27B-DFlash2",
+      "topology": "TP2/DP1; actual140 Phy8,9",
+      "K": 7,
+      "Q": 8,
+      "native": "5layers P2048 with full-retained KV; not Fullattention",
+      "W": 1024,
+      "graph": "Actualforward/conv/selector/walk/probcache+prepare_forward context/aux capture; CPU metadata/control outside; stableowner; no silent fallback.",
+      "evidence": "C306 normal OFF/ON, C313 independent numeric/Full/mapped128Target and finite normalreader; six-cell16436/65588 n4c1/out512 ordinaryEON.",
+      "limits": "No new Full/mixed checkpoint device claim, no extraFC/SP/GLMCP. Native P default recommended; W extra and Graph not guaranteed speedup."
+    },
+    {
+      "route": "Qwen3.6 Full8 DFlash",
+      "target": "/mnt/share/weight/Qwen3.6-35B-A3B-w8a8",
+      "draft": "/mnt/weight/Qwen3.6-35B-A3B-DFlash",
+      "topology": "TP4/DP1/EP; current139 Phy12-15",
+      "K": 7,
+      "Q": 8,
+      "W": 32768,
+      "allowed": "Only originalprompt33025/max_tokens64/actual1/padded1/capture8/maxlen40960/maxseq1,sync/noPrefix/noFC/noCP,no knownpreempt/resume",
+      "evidence": "C322 two sequential ordinary requests successful/producer0/API0. Originalouter2 KeyErrorrank preserved; actual readonly Tool30 all4 and sameSource normal checker PASS; normalreader closed. C311 strict single numeric/Full/80mappedTarget retained by production impact reuse, not newC322numeric.",
+      "reject": "active>=2,otherprompt/outputbudget/padding/DP2/features/checkpoint before unsupportedGraph; no eager fallback."
+    },
+    {
+      "route": "Qwen3.6 Eagle3",
+      "target": "/mnt/share/weight/Qwen3.6-35B-A3B-w8a8",
+      "draft": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/models/hf_drafts/specdrift-qwen3.6-35b-a3b-eagle3_cda3d86f3681_fc_norm_aux",
+      "topology": "TP4/DP1/EP",
+      "K": 3,
+      "W": 1024,
+      "allowed": "Onlyprompt257 or2051/maxoutput32/actual1padded1/reviewedTargetbackendSPpair/DraftSPoff,sync/noPrefix/noFC/noCP,no knownpreempt/resume",
+      "evidence": "C303 firstQ4+ARQ1 strict24consumer/Full/Target; C315 two ordinaryrequests including terminalK0 first-only and scopednormalreader. 98GraphHoststages+2initialeagerfirst/rank; not dynamicK.",
+      "reject": "4requests and all unqualified shapes/configs; originalvalidFAIL/APIunknown retained."
+    }
+  ],
+  "remaining_limits": [
+    "Designated SWA6 DFlash checkpoint DraftGraph remains explicitly rejected, WindowOFF andON; raw native-call anomaly/API applicability/official legalmodelpath attribution notproved. Other SWA and DFlash2 not blanket-disabled.",
+    "Full8 prior multi-request/DP2 and Eagle4-request effectiveoutput/KV failures remain; approved finite entry protection preserves future scope, not failure waiver.",
+    "C151 DSpark/C225 Full8 naturaltrajectory differences remain quality/restriction items under accepted comparable-prestate contract, not generally explained by padding/BF16/native probes.",
+    "Actualbinding and last-reader correctness requirements unchanged. Direct per-execution operands and hardware physical read-set UNPROVEN/NOT_OBSERVED; no inference that hardware onlytoucheswindowaddresses.",
+    "Businessquality/formalrelease/publicGate and finalPR merge notapproved. UnifiedGraph remoteCI notclaimed; historicalKVPoolWorker mypyFAIL/laterjobs skipped must be checked at finalintegration, not hidden by Source/Host results."
+  ],
+  "launch_accounting": {
+    "top_level_R9_model_route_attempt_dirs": 32,
+    "producer_or_model_work_evidence_cases": 27,
+    "explicit_deduplicated_producer_terminal": 26,
+    "producer_return0": 18,
+    "producer_nonzero_failure": 7,
+    "user_migration_SIGINT": 1,
+    "real_old_C310_Full8_with_producer_exit_UNKNOWN": 1,
+    "other_cases_model_start_unproved_or_explicit_admission_before_model": 5,
+    "not_weight_load_count": true,
+    "checker_recompute_probe_fixture_profiler_not_double_counted": true,
+    "oldFailuresPreserved": true,
+    "latestC322_original_outer": 2,
+    "latestC322_producer": 0,
+    "latestC322_readonly_recovery": "PASS"
+  },
+  "next_action": "No device queue. Wait for user final PR commit/pin/merge instruction; review only actualdiff, preserve this fixed candidate/evidence. Do not auto-restart old runtime plans or new resourcewindow.",
+  "observe": {
+    "progress": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/all/adapt进度.md",
+    "report": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/all/adapt_任务总报告.md",
+    "progress_log": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/all/adapt_progress.log",
+    "live": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/all/adapt_live.log",
+    "index": "/mnt/share/z00937950/project/speculate_sliding_window_mrv2/dev/all/adapt_日志入口.json"
+  },
+  "handoff_notes": "Raw tensors/traces/models retained shared in place with original per-artifact SHA/manifests; no repeated large archive or downloads. Source bundle restore is server selfcheck, independentCPU checks are separate, user receiving validation notclaimed.",
+  "post_release_resource_observation": {
+    "sample_utc": "2026-10-31T15:06:09.531675+00:00",
+    "host": "node-25-139",
+    "physical_devices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "context_memory_MB_range": [
+      19019,
+      20004
+    ],
+    "own_task_processes": [],
+    "own_active_leases": [],
+    "attribution": "UNATTRIBUTED_NOT_THIS_GRAPH_TASK; host/container PIDs not visible in this container /proc; owner unknown",
+    "example_phy0": {
+      "host_pid": 254524,
+      "container_pid": 2855586
+    },
+    "example_phy15": {
+      "host_pid": 489844,
+      "container_pid": 2856899
+    },
+    "foreign_process_operations": false,
+    "effect": "Observed after our completed qualification and cleanup; no current task to interrupt, no resource release request needed; original 14:45 release snapshot remains unchanged."
+  }
+}
