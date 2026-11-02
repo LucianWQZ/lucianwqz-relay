@@ -1,0 +1,10 @@
+{
+  "product": "npu-resource-dashboard",
+  "version": "1.0.8",
+  "launcher": "NPU-Dashboard-v1.0.8.exe",
+  "channel": "local",
+  "buildDate": "2026-10-28",
+  "legacyReferenceVersion": "1.0.0",
+  "notes": "v1.0.8: native always-on-top cluster overview with true Windows transparency, lockable position/size, and shared rank hover details for ownership, PID, user, matches, and working directory."
+}
+

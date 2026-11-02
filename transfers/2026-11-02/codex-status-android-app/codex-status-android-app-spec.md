@@ -123,10 +123,12 @@ cs --history 01a161fb-8dba-7ae3-a260-abdee005da7a --tail 20
 |---|---|
 | `ntfy_url` | 固定 `https://ntfy.sh` |
 | `ntfy_topic` | 手机订阅的 topic（**secret**，向用户索取，不要硬编码进公开仓库） |
-| `notify_start` | 是否推送 `task_started`（默认 `false`） |
+| `notify_start` | 是否推送 `task_started`（当前 `true`；设 `false` 可把 ntfy 消息量减半） |
 | `notify_complete` | 是否推送 `task_complete`（默认 `true`） |
-| `truncate` | 推送摘要中 Q/A 的最大字符数（默认 600） |
-| `store_chars` | JSON 事件中 Q/A 的最大字符数（默认 4000） |
+| `truncate` | 推送摘要中 A 的最大字符数（默认 220） |
+| `event_chars` | JSON 事件 `session` 中 Q/A 的最大字符数（默认 200） |
+| `max_event_bytes` | 单条事件 JSON 的 UTF-8 上限（默认 3500，ntfy 单条消息上限约 4096 字节）；设为 `0` 关闭限制并自动使用 `store_chars` 长度 |
+| `store_chars` | 状态文件 `codex-status.json` 中 Q/A 的最大字符数（默认 4000，不影响推送大小） |
 | `watch_hours` | 扫描最近多少小时的 rollout（默认 72） |
 | `max_sessions` | dashboard/状态里保留的顶层 session 数（默认 6） |
 | `poll_seconds` | 轮询间隔（默认 1.5 秒） |
@@ -462,14 +464,25 @@ codex-open <session_id>
 ```bash
 source /mnt/share/z00937950/tools/env.sh
 
+# 1) 通道测试
 cs --test-push
+
+# 2) 合成 task_started（测试低优先级/working 展示）
+cs --test-event task_started
+
+# 3) 合成 task_complete（测试高优先级、震动、Q/A、action）
+cs --test-event task_complete
 ```
 
-手机应收到：
+预期：
 
-```json
-{"schema":"codex-status-event-v1","event":"test", ...}
-```
+| 命令 | event | severity | session.state | 说明 |
+|---|---|---|---|---|
+| `--test-push` | `test` | low | null | 只验证通道 |
+| `--test-event task_started` | `task_started` | low | working | 测试“开始”通知 |
+| `--test-event task_complete` | `task_complete` | high | closed | 测试“完成”通知、Q/A、action |
+
+合成事件使用 `session_id=00000000-0000-0000-0000-000000000001`，只用于 App 测试，不对应真实 Codex 会话。
 
 真实任务：
 
